@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Environment & Keys
+.env
+
+# Data & Models (Optional: keep if you want the data visible)
+.cache/
+data/movies.json
+data/*.jpeg
+
+# System
+.DS_Store
+cache/
